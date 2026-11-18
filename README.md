@@ -21,7 +21,7 @@ Development starts with a clear purpose. Prompt Engineering translates ideas, re
 | Project | Platform | Focus |
 | --- | --- | --- |
 | [CAMT — Cyber Advanced Threat Modeling Tool](https://github.com/cyberfirepulse/CAMT-Updates) | Windows & Linux | Cybersecurity analysis, threat modeling, threat intelligence, network analysis, and digital forensics. |
-| [Prompt Builder](https://github.com/cyberfirepulse/promptbuilder) | Windows | Design, reuse, and send structured AI prompts for technical work and education. |
+| [Assembly Editor](https://github.com/cyberfirepulse/AssemblyEditor) | Windows | Write, build and run x64 assembly with NASM/GCC, bilingual help, disassembly and educational ROP/JOP analysis. |\n| [Prompt Builder](https://github.com/cyberfirepulse/promptbuilder) | Windows | Design, reuse, and send structured AI prompts for technical work and education. |
 | [GUI Framework Tool](https://github.com/cyberfirepulse/GUIFrameworkTool) | Windows | Visually design desktop interfaces and generate Python, PowerShell, C#, or Java applications. |
 | [Podcast Studio](https://github.com/cyberfirepulse/podcaststudio) | Windows | Prepare, record, edit, and export podcasts, with speech-generation options. |
 | [OS-builder](https://github.com/cyberfirepulse/OS-builder) | Windows | Releases, installers, and update information for Snoop OS Builder. |
@@ -79,7 +79,7 @@ Ontwikkeling begint met een duidelijk doel. Prompt Engineering vertaalt ideeën,
 | Project | Platform | Toepassing |
 | --- | --- | --- |
 | [CAMT — Cyber Advanced Threat Modeling Tool](https://github.com/cyberfirepulse/CAMT-Updates) | Windows & Linux | Cybersecurityanalyse, dreigingsmodellering, dreigingsinformatie, netwerkanalyse en digitale forensiek. |
-| [Prompt Builder](https://github.com/cyberfirepulse/promptbuilder) | Windows | Gestructureerde AI-prompts ontwerpen, hergebruiken en versturen voor technisch werk en onderwijs. |
+| [Assembly Editor](https://github.com/cyberfirepulse/AssemblyEditor) | Windows | x64-assembly schrijven, bouwen en uitvoeren met NASM/GCC, tweetalige Help, disassembly en didactische ROP/JOP-analyse. |\n| [Prompt Builder](https://github.com/cyberfirepulse/promptbuilder) | Windows | Gestructureerde AI-prompts ontwerpen, hergebruiken en versturen voor technisch werk en onderwijs. |
 | [GUI Framework Tool](https://github.com/cyberfirepulse/GUIFrameworkTool) | Windows | Desktopinterfaces visueel ontwerpen en applicaties genereren in Python, PowerShell, C# of Java. |
 | [Podcast Studio](https://github.com/cyberfirepulse/podcaststudio) | Windows | Podcasts voorbereiden, opnemen, bewerken en exporteren, met mogelijkheden voor spraakgeneratie. |
 | [OS-builder](https://github.com/cyberfirepulse/OS-builder) | Windows | Releases, installatiebestanden en update-informatie voor Snoop OS Builder. |
