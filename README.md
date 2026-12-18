@@ -26,7 +26,11 @@ Development starts with a clear purpose. Prompt Engineering translates ideas, re
 | [GUI Framework Tool](https://github.com/cyberfirepulse/GUIFrameworkTool) | Windows | Visually design desktop interfaces and generate Python, PowerShell, C#, or Java applications. |
 | [Podcast Studio](https://github.com/cyberfirepulse/podcaststudio) | Windows | Prepare, record, edit, and export podcasts, with speech-generation options. |
 | [OS-builder](https://github.com/cyberfirepulse/OS-builder) | Windows | Releases, installers, and update information for Snoop OS Builder. |
-| [Android Applications](https://github.com/cyberfirepulse/Android) | Android | CameraWeerCoach, BushCraft-Pro, and Weer-Extremen: photography, outdoor life, weather, and natural hazards. |
+| [BLE Scanner](https://github.com/cyberfirepulse/BLEScanner) | Windows | Scan, log and analyse Bluetooth Low Energy devices nearby. |
+| [Code Signing Manager](https://github.com/cyberfirepulse/CodeSigningManager) | Windows | Manage code-signing certificates and sign your own applications. |
+| [Bible Study App](https://github.com/cyberfirepulse/bijbelstudie) · [updates](https://github.com/cyberfirepulse/BijbelApp-Updates) | Windows & Android | Offline Bible study with timeline, maps, Strong's numbers and an optional shared agenda. |
+| [AMH — Academy Management Hub](https://github.com/cyberfirepulse/Android) | Android | Training and assessment app for cybersecurity courses: quizzes, guides, challenges and progress tracking. |
+| [Android Applications](https://github.com/cyberfirepulse/Android) | Android | Camera-Coach, BushCraft-Pro and Weather-Extremes: photography, outdoor life, weather, and natural hazards. |
 
 Each project repository provides its own documentation, downloads, platform requirements, and licensing information.
 
@@ -85,7 +89,11 @@ Ontwikkeling begint met een duidelijk doel. Prompt Engineering vertaalt ideeën,
 | [GUI Framework Tool](https://github.com/cyberfirepulse/GUIFrameworkTool) | Windows | Desktopinterfaces visueel ontwerpen en applicaties genereren in Python, PowerShell, C# of Java. |
 | [Podcast Studio](https://github.com/cyberfirepulse/podcaststudio) | Windows | Podcasts voorbereiden, opnemen, bewerken en exporteren, met mogelijkheden voor spraakgeneratie. |
 | [OS-builder](https://github.com/cyberfirepulse/OS-builder) | Windows | Releases, installatiebestanden en update-informatie voor Snoop OS Builder. |
-| [Android-applicaties](https://github.com/cyberfirepulse/Android) | Android | CameraWeerCoach, BushCraft-Pro en Weer-Extremen: fotografie, buitenleven, weer en natuurrampen. |
+| [BLE Scanner](https://github.com/cyberfirepulse/BLEScanner) | Windows | Bluetooth Low Energy-apparaten in de buurt scannen, loggen en analyseren. |
+| [Code Signing Manager](https://github.com/cyberfirepulse/CodeSigningManager) | Windows | Codeondertekeningscertificaten beheren en eigen applicaties ondertekenen. |
+| [Bijbelstudie-app](https://github.com/cyberfirepulse/bijbelstudie) · [updates](https://github.com/cyberfirepulse/BijbelApp-Updates) | Windows & Android | Offline bijbelstudie met tijdlijn, kaarten, Strong's-nummers en optionele gedeelde agenda. |
+| [AMH — Academy Management Hub](https://github.com/cyberfirepulse/Android) | Android | Trainings- en toetsapp voor cybersecurityonderwijs: quizzen, uitleg, challenges en voortgang. |
+| [Android-applicaties](https://github.com/cyberfirepulse/Android) | Android | Camera-Coach, BushCraft-Pro en Weather-Extremes: fotografie, buitenleven, weer en natuurrampen. |
 
 Elke projectrepository bevat de eigen documentatie, downloads, systeemeisen en licentie-informatie.
 
