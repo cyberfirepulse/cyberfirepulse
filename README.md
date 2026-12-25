@@ -41,6 +41,7 @@ Each project repository provides its own documentation, downloads, platform requ
     <th>CAMT · Windows &amp; Linux</th>
     <th>Gui_FrameWork Builder</th>
     <th>Prompt Builder · Windows</th>
+    <th>Bible study guide</th>
   </tr>
   <tr>
     <td align="center" valign="middle">
@@ -59,6 +60,11 @@ Each project repository provides its own documentation, downloads, platform requ
       </a>
     </td>
   </tr>
+  <tr><td align="center" valign="middle">      
+    <a href="https://github.com/user-attachments/assets/2e125dfe-7c9f-4c2f-b840-998a174b1ad1">
+        <img src="https://github.com/user-attachments/assets/2e125dfe-7c9f-4c2f-b840-998a174b1ad1" alt="Prompt Builder screenshot" width="260"></td>
+      <td align="center" valign="middle"></td>
+      <td align="center" valign="middle"></td></tr>
 </table>
 
 <p align="center"><em>Click an image to enlarge · Klik op een afbeelding om te vergroten</em></p>
