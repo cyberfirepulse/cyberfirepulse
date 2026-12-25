@@ -41,7 +41,6 @@ Each project repository provides its own documentation, downloads, platform requ
     <th>CAMT · Windows &amp; Linux</th>
     <th>Gui_FrameWork Builder</th>
     <th>Prompt Builder · Windows</th>
-    <th>Bible study guide</th>
   </tr>
   <tr>
     <td align="center" valign="middle">
@@ -60,9 +59,11 @@ Each project repository provides its own documentation, downloads, platform requ
       </a>
     </td>
   </tr>
+      <th>Bible study guide</th>
   <tr><td align="center" valign="middle">      
-    <a href="https://github.com/user-attachments/assets/2e125dfe-7c9f-4c2f-b840-998a174b1ad1">
-        <img src="https://github.com/user-attachments/assets/2e125dfe-7c9f-4c2f-b840-998a174b1ad1" alt="Prompt Builder screenshot" width="260"></td>
+    <a href="https://github.com/user-attachments/assets/ff4b28d9-01ef-46a5-8783-eea770ab0c33">
+        <img src="https://github.com/user-attachments/assets/ff4b28d9-01ef-46a5-8783-eea770ab0c33" alt="Bible study App" width="260"></td>
+    </a>
       <td align="center" valign="middle"></td>
       <td align="center" valign="middle"></td></tr>
 </table>
